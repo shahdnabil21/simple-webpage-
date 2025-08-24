@@ -1,0 +1,149 @@
+/* Small devices */
+
+/*  Medium devices  */
+@media (min-width: 768px) { 
+         .navbar {
+    display: flex;
+}
+  #menuList {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+    
+}
+.navbar .contact {
+  display: block;
+}
+.hamburger {
+  display: none;
+}
+.navbar ul {
+  display: flex;
+  flex-direction: row;
+
+}
+.section1 .persantage{
+    width: 20%;
+
+}
+.section1 .content{
+    width: 50%;
+    }
+h2{
+    font-size: 45px;
+}
+
+.section3 .content p{
+      font-size: 22px;
+     width: 936px;
+
+}
+.section4 .sectionBody{
+  display: flex;
+  flex-direction: row;
+ 
+}
+.section4 .sectionBody .content1{
+  width: 30%;
+}
+
+.section6 .content{
+  display: flex;
+    flex-direction: row;
+}
+.section6 .content .left{
+  width: 30%;
+}
+ .content .boxes{
+  width: 30%;
+  border-color:#3CAB90 ;
+}
+.section6 .content .spare{
+  width: 30%;
+}
+.section7 .content{
+  display: flex;
+  flex-direction: row;
+
+}
+.section8 .content{
+  display: flex;
+  flex-direction: row;
+}
+.section8 .content .left{
+  width: 30%;
+}
+   .section7{
+  margin-bottom: 220px;
+}
+.section8 .content .right{
+  width: 60%;
+}
+.section8 .content .right p{
+  font-size: 25px;
+}
+.section8 .content .right .second .sign i{
+  padding: 20px;
+}
+footer .lastSection{
+  display: flex;
+  flex-direction: row;
+    
+}
+
+footer{
+  text-align: start;
+}
+footer .footerBottom {
+  font-size: 14px;
+}
+
+
+footer .lastSection .left,footer .lastSection .right{
+  width: 40%;
+}
+}
+/*  Large devices */
+@media (min-width: 992px) {
+     
+    .section2 .content{
+    display: flex;
+    flex-direction: row;
+}
+.section2{
+     height: 80vh;
+}
+.section2 .content .left {
+  width: 50%;
+}
+.section2 .content .right .box .orangeBox {
+  bottom: 20px;
+  left: -50px;
+}
+.section5{
+    height: 65vh;
+}
+.section5 .content{
+  width: 50%;
+  height: 300px;
+}
+.section5 .content p{
+  font-size: 20px;
+}
+.section5 .content h2{
+  font-weight: 500;
+}
+ .section7 .content{
+  display: flex;
+  flex-direction: row;
+
+}
+ }
+/* X-Large devices */
+@media (min-width: 1200px) {  }
+/*  XX-Large devices */
+@media (min-width: 1400px) {  }
